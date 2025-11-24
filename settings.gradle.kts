@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Counter"
-include(":app")
+//rootProject.name = "Counter"
+//include(":app")

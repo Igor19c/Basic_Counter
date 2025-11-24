@@ -3,11 +3,13 @@ package com.example.counter
 import android.media.MediaPlayer
 import android.os.Bundle
 import android.widget.Button
+import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import jp.wasabeef.blurry.Blurry
 
 class MainActivityTest : AppCompatActivity() {
 
@@ -50,6 +52,16 @@ class MainActivityTest : AppCompatActivity() {
             updateCounterText()
         }
 
+
+        //val glowLayer: ImageView = findViewById(R.id.glow_layer)
+        //glowLayer.post {
+        //    Blurry.with(this)
+        //        .radius(25)
+        //        .sampling(2)
+        //        .async()
+        //        .capture(glowLayer)
+        //        .into(glowLayer)
+        //}
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
